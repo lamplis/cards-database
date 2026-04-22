@@ -83,11 +83,15 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
-			subtype: "unlimited",
+			subtype: "1999-2000-copyright",
 			thirdParty: {
 				cardmarket: 273741,
 				tcgplayer: 42389
-			},
+			}
+		},
+		{
+			type: "normal",
+			subtype: "unlimited"
 		},
 		{
 			type: "normal",
@@ -102,22 +106,20 @@ const card: Card = {
 			type: "normal",
 			subtype: "shadowless",
 			thirdParty: {
-				tcgplayer: 107043,
 				cardmarket: 660182
-			},
+			}
 		},
 		{
-			type: "normal",
-			subtype: "1999-2000-copyright",
+			type: "V3",
+			cardmarketLabels: ["Attention: Oversized Card", "Not Tournament Legal"]
 		},
 		{
-			type: "normal",
-			size: "jumbo",
-			stamp: ["pikachu"],
+			type: "V3",
+			cardmarketLabels: ["Attention: Oversized Card", "Not Tournament Legal"],
 			thirdParty: {
 				cardmarket: 547241
-			},
-		},
+			}
+		}
 	],
 }
 
