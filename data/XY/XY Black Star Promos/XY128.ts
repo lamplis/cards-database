@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "kawayoo",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	set: Set,
 

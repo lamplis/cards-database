@@ -74,11 +74,6 @@ const card: Card = {
 		},
 	],
 
-	description: {
-		en: "Flies at high speed and attacks using the large, venomous stingers on its forelegs and tail.",
-	},
-
-
 	variants: [
 		{
 			type: "normal",

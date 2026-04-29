@@ -89,7 +89,7 @@ const card: Card = {
 				cardmarket: 278998,
 				tcgplayer: 87294
 			}
-		},
+		}
 	],
 
 }

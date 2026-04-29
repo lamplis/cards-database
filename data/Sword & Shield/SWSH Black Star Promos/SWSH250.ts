@@ -14,8 +14,7 @@ const card: Card = {
 		en: "Lumineon V"
 	},
 
-	illustrator: "PLANETA Tsuji",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 170,
 	types: ["Water"],

@@ -12,7 +12,7 @@ const card: Card = {
 		fr: "Axoloto",
 	},
 
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 60,
 	types: ["Water"],

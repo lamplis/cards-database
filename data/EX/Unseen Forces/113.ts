@@ -76,13 +76,12 @@ const card: Card = {
 	
 	retreat: 1,
 
-
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
-				tcgplayer: 85275,
-			},
+				tcgplayer: 85275
+			}
 		},
 	],
 }

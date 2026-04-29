@@ -8,8 +8,8 @@ const card: Card = {
 		fr: "Celebi"
 	},
 
-	illustrator: "Tomokazu Komiya",
-	rarity: "Promo",
+	illustrator: "Mitsuhiro Arita",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	set: Set,
 

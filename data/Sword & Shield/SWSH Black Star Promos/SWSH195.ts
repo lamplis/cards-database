@@ -14,8 +14,7 @@ const card: Card = {
 		en: "Leafeon VSTAR"
 	},
 
-	illustrator: "5ban Graphics",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 260,
 	types: ["Grass"],

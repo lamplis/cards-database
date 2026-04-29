@@ -17,8 +17,7 @@ const card: Card = {
 		en: "Charizard V"
 	},
 
-	illustrator: "Oswaldo KATO",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 220,
 	types: ["Fire"],

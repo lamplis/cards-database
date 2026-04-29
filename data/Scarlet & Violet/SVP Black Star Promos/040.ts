@@ -11,7 +11,7 @@ const card: Card = {
 		fr: "Pohm",
 	},
 
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 50,
 	types: ["Lightning"],

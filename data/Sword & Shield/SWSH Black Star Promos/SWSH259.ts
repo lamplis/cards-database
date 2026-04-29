@@ -14,8 +14,7 @@ const card: Card = {
 		en: "Giratina V"
 	},
 
-	illustrator: "PLANETA Mochizuki",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 220,
 	types: ["Dragon"],

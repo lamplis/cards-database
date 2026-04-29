@@ -14,8 +14,7 @@ const card: Card = {
 		en: "Charizard VMAX"
 	},
 
-	illustrator: "Shiburingaru",
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 330,
 	types: ["Fire"],

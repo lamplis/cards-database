@@ -65,14 +65,13 @@ const card: Card = {
 
 	retreat: 1,
 
-	thirdParty: {
-		cardmarket: 278355,
-		tcgplayer: 84394
-	},
-
 	variants: [
 		{
-			type: "normal"
+			type: "normal",
+			thirdParty: {
+				cardmarket: 278355,
+				tcgplayer: 84394
+			}
 		},
 		{
 			type: "reverse"

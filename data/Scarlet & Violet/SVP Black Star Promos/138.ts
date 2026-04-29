@@ -11,7 +11,7 @@ const card: Card = {
 		fr: "Porygon2",
 	},
 
-	rarity: "Promo",
+	rarity: "Black Star Promo",
 	category: "Pokemon",
 	hp: 90,
 	types: ["Colorless"],
