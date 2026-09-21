@@ -11,7 +11,7 @@ const card: Card = {
 		fr: "Pachirisu",
 	},
 
-	rarity: "Black Star Promo",
+	rarity: "Promo",
 	category: "Pokemon",
 	hp: 70,
 	types: ["Lightning"],

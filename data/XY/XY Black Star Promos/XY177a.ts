@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "You Iribi",
-	rarity: "Black Star Promo",
+	rarity: "Promo",
 	category: "Trainer",
 	set: Set,
 	trainerType: "Supporter",
