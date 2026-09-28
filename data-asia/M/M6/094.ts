@@ -55,6 +55,7 @@ const card: Card = {
 	regulationMark: "J",
 	rarity: "Ultra Rare",
 	dexId: [687],
+	cameoDexIds: [687],
 
 	suffix: "EX",
 };
