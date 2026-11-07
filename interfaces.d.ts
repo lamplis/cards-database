@@ -82,7 +82,7 @@ export interface variant_detailed {
 	 * - snowflake: a card that is stamped with a snowflake, available in the yearly advent calendar
 	 * - trick-or-trade: a card that is stamped with a pikachu-pumpkin, available in the yearly halloween/trick-or-trade boosters
 	 * - ace-trainer: a card that is stamped with a golden ACE TRAINER, won by getting 200 championship points in the season since 2025 season.
-	 * - game-on: a card that is stamped with "Pokémon Game On!", a regional exclusive promotional distribution in Southeast Asia.
+	 * - game-on: The "Pokémon Game On!" stamp refers to a regional exclusive promotional distribution in southeast asia.
 	 * - player-rewards-program: a card that is stamped with the player reward logo, available in the yearly player rewards program (play! pokemon prize pack)
 	 */
 	stamp?: Array<VariantStamps>
