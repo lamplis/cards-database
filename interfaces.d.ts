@@ -312,6 +312,11 @@ export interface Card {
 			| 'Mega Hyper Rare'
 			// Mega Evolution attack rare variant
 			| 'Mega Attack Rare'
+			| 'Triple Rare'
+			// Japanese Character Rares (since SM11b Dream League)
+			| 'Character Rare' | 'Character Super Rare'
+			// Futuristic Rare (30th Celebration)
+			| 'Futuristic Rare'
 			// Pokémon TCG Pocket Rarities
 			| 'One Diamond' | 'Two Diamond' | 'Three Diamond' | 'Four Diamond' | 'One Star' | 'Two Star' | 'Three Star' | 'Crown' | 'One Shiny' | 'Two Shiny'
 			| 'Promo' | 'Prism Star'

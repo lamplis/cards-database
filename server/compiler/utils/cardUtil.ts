@@ -106,17 +106,17 @@ function spaceFreeEnglishSeriesAliases(setId: string): string[] {
 	}
 	const digits = match[2]
 	const unpadded = String(Number(digits))
-	return [...new Set([`${prefix}${digits}`, `${prefix}${unpadded}`])]
+	return [...new globalThis.Set([`${prefix}${digits}`, `${prefix}${unpadded}`])]
 }
 
 function reprintCodeOwners(sets: ReadonlyArray<PlayReprintSetRef>): Map<string, string> {
-	const owners = new Map<string, Set<string>>()
+	const owners = new Map<string, globalThis.Set<string>>()
 	const add = (code: string | undefined, setId: string) => {
 		if (!code || /\s/.test(code)) {
 			return
 		}
 		const key = code.toUpperCase()
-		const ids = owners.get(key) ?? new Set<string>()
+		const ids = owners.get(key) ?? new globalThis.Set<string>()
 		ids.add(setId)
 		owners.set(key, ids)
 	}
